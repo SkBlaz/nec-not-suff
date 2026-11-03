@@ -1,0 +1,32 @@
+[project]
+name = "spectral-rejection-test"
+version = "1.0.0"
+description = "Replication code for 'A Spectral Rejection Test for Value-Linear Attention Surrogates' (NeurIPS 2026)."
+readme = "README.md"
+authors = [
+    { name = "Blaž Škrlj" },
+    { name = "Ivan Can Arisoy" },
+    { name = "Solal Vernier" },
+]
+license = { file = "LICENSE" }
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "numpy==1.26.4",
+    "scipy==1.11.4",
+    "pandas==2.2.2",
+    "matplotlib==3.8.4",
+]
+
+[project.optional-dependencies]
+models = [
+    "torch==2.4.1",
+    "transformers==4.56.2",
+    "accelerate==0.34.2",
+    "safetensors==0.4.5",
+    "datasets==2.21.0",
+    "huggingface-hub>=0.34,<1.0",
+    "tqdm==4.66.5",
+]
+
+[tool.uv]
+package = false
