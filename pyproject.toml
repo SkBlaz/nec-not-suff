@@ -4,9 +4,9 @@ version = "1.0.0"
 description = "Replication code for 'A Spectral Rejection Test for Value-Linear Attention Surrogates' (NeurIPS 2026)."
 readme = "README.md"
 authors = [
-    { name = "Blaž Škrlj" },
-    { name = "Ivan Can Arisoy" },
-    { name = "Solal Vernier" },
+    { name = "Blaž Škrlj", email = "blaz.skrlj@teads.com" },
+    { name = "Ivan Can Arisoy", email = "ivan.arisoy@teads.com" },
+    { name = "Solal Vernier", email = "solal.vernier@teads.com" },
 ]
 license = { file = "LICENSE" }
 requires-python = ">=3.11,<3.13"
