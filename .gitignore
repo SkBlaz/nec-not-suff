@@ -1,0 +1,13 @@
+runs/
+
+experiments/results/
+experiments/logs/
+experiments/tables/
+experiments/figures/
+experiments/data/
+experiments/jobs/
+
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
